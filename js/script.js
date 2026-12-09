@@ -1,5 +1,5 @@
 // Welcome message
-alert("Welcome to Gowtham's Portfolio!");
+alert("Welcome to BHASWANTH's Portfolio!");
 
 // 1. Time-based greeting
 
