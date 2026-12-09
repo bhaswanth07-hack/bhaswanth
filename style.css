@@ -1,0 +1,288 @@
+:root {
+    --primary: #2563eb;
+    --background: #f4f7ff;
+    --text: #222;
+    --card: white;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: var(--primary);
+    color: white;
+    padding: 18px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+
+button, .btn {
+    background: var(--primary);
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+header button {
+    background: white;
+    color: var(--primary);
+}
+
+/* Sections */
+
+section {
+    padding: 55px 10%;
+}
+
+section h2 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+/* Home */
+
+#home {
+    text-align: center;
+    padding-top: 70px;
+}
+
+#home h1 {
+    font-size: 32px;
+    margin: 15px;
+}
+
+#home h3 {
+    color: var(--primary);
+    margin: 10px;
+}
+
+.profile-icon {
+    width: 150px;
+    height: 150px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 40px;
+    font-weight: bold;
+    margin: auto;
+}
+
+#home .btn {
+    display: inline-block;
+    margin: 15px 5px;
+}
+
+/* About */
+
+#about ul {
+    margin: 15px 25px;
+}
+
+/* Education */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+}
+
+caption {
+    font-weight: bold;
+    padding: 10px;
+}
+
+th, td {
+    border: 1px solid #aaa;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: var(--primary);
+    color: white;
+}
+
+/* Skills */
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.skills div {
+    background: var(--card);
+    border: 1px solid #ccc;
+    padding: 18px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Projects */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #ca0909;
+}
+
+.project-icon {
+    background: var(--primary);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    font-size: 30px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--primary);
+}
+
+/* Contact */
+
+form {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+#formMsg {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.email {
+    margin-top: 20px;
+}
+
+/* Footer */
+
+footer {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+}
+
+/* Dark Mode */
+
+body.dark {
+    --background: #121827;
+    --text: white;
+    --card: #202c40;
+}
+
+body.dark .skills div,
+body.dark .card {
+    border-color: #526079;
+}
+
+/* Back to Top */
+
+#topBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 22px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .skills {
+        grid-template-columns: 1fr;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 35px 5%;
+    }
+}
